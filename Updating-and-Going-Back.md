@@ -23,7 +23,8 @@ Update the card and the bootloader together: a version's bootloader and card bel
 
 The flash package has the console's **stock bootloader** too. Flash it the same way, from:
 
-- `spflash/stock/` (SP Flash Tool, Windows; Download Only, lk_a and lk_b ticked)
+- `spflash/stock/` (SP Flash Tool v5, Windows, from the windows-tools package; Download Only,
+  lk_a and lk_b ticked)
 - `mtkclient/flash_stock.sh` (Linux)
 - `fastboot/flash_stock.bat` or `.sh` (from GammaOS Pico's bootloader)
 

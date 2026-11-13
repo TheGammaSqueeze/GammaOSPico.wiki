@@ -4,15 +4,17 @@ Three steps: **prepare the microSD card**, **flash the bootloader**, **start**. 
 [[Before You Start]] first.
 
 > [!IMPORTANT]
-> **You install the bootloader with SP Flash Tool (Windows) or mtkclient (Linux).** Both work on a
+> **You install the bootloader with SP Flash Tool v5 (Windows) or mtkclient (Linux).** Both work on a
 > stock, locked console, need no unlock, and do not erase anything. fastboot is only for updates
 > after GammaOS Pico is already installed, never for the first install.
 
-Download both zips of the latest version from the
+Download the latest version's zips from the
 [Releases](https://github.com/TheGammaSqueeze/GammaOSPico/releases) page:
 
 - `gammaos-pico-kpa-<version>-sdcard.zip`: what goes on the card
-- `gammaos-pico-kpa-<version>-flash.zip`: the bootloader and the tools to flash it
+- `gammaos-pico-kpa-<version>-flash.zip`: the bootloader and the packages to flash it
+- `gammaos-pico-kpa-windows-tools.zip` (Windows only): SP Flash Tool v5.1924 and MediaTek's USB
+  driver
 
 ## 1. Format the microSD card (FAT32 or exFAT)
 
@@ -63,18 +65,23 @@ GNOME Disks (Format Partition, type exFAT or FAT) does the same with a window.
 
 ## 3. Flash the bootloader
 
-**Install with SP Flash Tool (Windows) or mtkclient (Linux).** They talk to the console's own
+**Install with SP Flash Tool v5 (Windows) or mtkclient (Linux).** They talk to the console's own
 preloader over USB, so they work on a stock, locked console, with no unlock and no data wipe. Use
 one of them for the first install. **fastboot does not install on a stock console** (the locked
 bootloader refuses it without an unlock, and an unlock erases your data); it is only for updates
 once GammaOS Pico is already on the console.
 
-### Windows: SP Flash Tool
+### Windows: SP Flash Tool v5
 
-1. Install the **MediaTek USB VCOM** driver and SP Flash Tool (V6, or v5 such as v5.1924).
-2. Unzip the flash package. Open SP Flash Tool, **Download** tab.
-3. **Scatter-loading File**: click **Browse** and pick the scatter in `spflash/gammaos/`:
-   `MT6785_Android_scatter.xml` for SP Flash Tool V6, `MT6785_Android_scatter.txt` for v5.
+The flash packages are for **SP Flash Tool v5**; SP Flash Tool V6 does not work with them. The
+release has everything Windows needs in **`gammaos-pico-kpa-windows-tools.zip`**: SP Flash Tool
+v5.1924 and MediaTek's USB driver, both as MediaTek ships them.
+
+1. Unzip `gammaos-pico-kpa-windows-tools.zip` and run **`MediaTek USB driver/MTK Driver Setup.exe`**
+   once to install the driver (restart if Windows asks).
+2. Unzip the flash package too. Open **`SP Flash Tool v5.1924/flash_tool.exe`**, **Download** tab.
+3. **Scatter-loading File**: click **Browse** and pick **`MT6785_Android_scatter.txt`** in
+   `spflash/gammaos/`.
 4. Set the mode to **Download Only**. Check that **only lk_a and lk_b** are ticked.
 
    > [!CAUTION]
