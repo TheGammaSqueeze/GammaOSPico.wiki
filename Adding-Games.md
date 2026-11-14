@@ -112,6 +112,8 @@ An archive that cannot be used is still listed, and starting it says why:
   Indigo themes show accented letters without their accents and other scripts as `_`. A character
   the menu has no drawing for (a rare Chinese character, an emoji, Thai or Indian scripts) shows as
   `?`. Search finds names by their letters without accents (typing `pokemon` finds Pokémon).
+
+  ![Names in seven scripts](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/names-library.png)
 - Battery saves, save states, box art, play time and the recently played list are all keyed by that
   name, so **renaming a game file loses the link** to its saves (rename its saves too, see
   [[Saves and States]]). A game moved from a folder to an archive of the same name keeps them.
