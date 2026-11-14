@@ -107,9 +107,18 @@ An archive that cannot be used is still listed, and starting it says why:
 
 - The menu shows the file's name without its extension, and without the region and dump tags at
   its end (`(USA)`, `[!]`).
+- Names can be in any language. The Current theme shows accented letters, Greek, Cyrillic,
+  Japanese (kana and kanji), Chinese, Korean, Hebrew and Arabic as they are; the Classic and GBA
+  Indigo themes show accented letters without their accents and other scripts as `_`. A character
+  the menu has no drawing for (a rare Chinese character, an emoji, Thai or Indian scripts) shows as
+  `?`. Search finds names by their letters without accents (typing `pokemon` finds Pokémon).
 - Battery saves, save states, box art, play time and the recently played list are all keyed by that
   name, so **renaming a game file loses the link** to its saves (rename its saves too, see
   [[Saves and States]]). A game moved from a folder to an archive of the same name keeps them.
+  Those files carry the game's name as it is (`saves/gba/Pokémon.sav`). Versions before 1.0.1
+  named them with `_` in place of each character outside plain ASCII (`Pok_mon.sav`): such a file
+  is still read, and the next save goes under the full name. Two games whose old names came out
+  the same (`宝可梦.gb` and `포켓몬.gb` were both `___`) leave the old file alone and start fresh.
 
 ## Limits
 

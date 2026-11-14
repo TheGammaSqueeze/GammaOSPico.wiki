@@ -5,6 +5,7 @@
 | `gammaos/boot.cfg` | `boot=sd` starts GammaOS Pico, `boot=android` starts Android (set by Boot to Android; hold SELECT at power on to come back) |
 | `gammaos/menu.pack`, `gammaos/current-*.pack` | the menu and its themes |
 | `gammaos/lang-*.pack` | the menu languages |
+| `gammaos/names.pack` | the letters game names in other scripts are drawn with |
 | `gammaos/settings.bin` | your settings |
 | `gammaos/folders.txt` | folders of your own to look for games in (see [[Adding Games]]) |
 | `gammaos/playtime.txt` | each game's play time and last played |
