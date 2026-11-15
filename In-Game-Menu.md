@@ -1,6 +1,7 @@
 # The in-game menu
 
-Press the **Menu** button during a game (hold it 1.5 s to go straight back to the menu).
+Press the **Menu** button during a game (hold it 1.5 s to go straight back to the menu). On the
+**Konkr Pocket Block** the Menu button is the **side key**.
 
 ![In a game](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/in-game.png)
 
@@ -15,15 +16,19 @@ Its first page:
 | Display, Sound, Gameplay, System | pages of settings (below) |
 | Reset game | restart the game |
 | Exit game | back to the menu, the battery save written |
+| Swap Disk Side | Famicom Disk System games only: takes the disk out and puts the next side in (turns the disk over) |
 
 The pages hold what each emulator offers:
 
-| Page | Game Boy Advance | Game Boy / Game Boy Color | SNES | Mega Drive, Master System, Game Gear, SG-1000 |
-|---|---|---|---|---|
-| Display | Brightness, LCD Filter, Aspect Ratio, Color Correction, BFI, Show FPS | Brightness, LCD Filter, Aspect Ratio, Palette (Game Boy), Color Correction, Correction Mode, Dark Filter, BFI, Show FPS | Brightness, LCD Filter, Aspect Ratio, Overscan, Hi-Res Blend, BFI, Show FPS | Brightness, Aspect Ratio, LCD Filter, BFI, Show FPS |
-| Sound | Volume | Volume | Volume, Audio Filter | Volume |
-| Gameplay | CPU Clock, Run-Ahead, Rewind, Benchmark, GBA Core (armGBA or gpSP), Core options, Latency LED, Panel Refresh | CPU Clock, Run-Ahead, Rewind | CPU Clock, Run-Ahead, Rewind, Turbo (auto-fire), Benchmark, Panel Refresh | CPU Clock, Run-Ahead, Rewind, Region, Refresh Rate |
-| System | Resume on Power On, Resume on Game Open, BIOS Intro Background, Skip BIOS Intro, Battery | Resume on Power On, Battery | Resume on Power On, Battery | Resume on Power On, Battery |
+| Page | Game Boy Advance | Game Boy / Game Boy Color | NES / Famicom Disk System | SNES | Mega Drive, Master System, Game Gear, SG-1000 |
+|---|---|---|---|---|---|
+| Display | Brightness, LCD Filter, Aspect Ratio, Color Correction, BFI, Show FPS | Brightness, LCD Filter, Aspect Ratio, Palette (Game Boy), Color Correction, Correction Mode, Dark Filter, BFI, Show FPS | Brightness, Aspect Ratio, LCD Filter, BFI, Show FPS | Brightness, LCD Filter, Aspect Ratio, Overscan, Hi-Res Blend, BFI, Show FPS | Brightness, Aspect Ratio, LCD Filter, BFI, Show FPS |
+| Sound | Volume | Volume | Volume | Volume, Audio Filter | Volume |
+| Gameplay | CPU Clock, Run-Ahead, Rewind, Benchmark, GBA Core (armGBA or gpSP), Core options, Latency LED, Panel Refresh | CPU Clock, Run-Ahead, Rewind | CPU Clock, Run-Ahead, Rewind, Region, Refresh Rate | CPU Clock, Run-Ahead, Rewind, Turbo (auto-fire), Benchmark, Panel Refresh | CPU Clock, Run-Ahead, Rewind, Region, Refresh Rate |
+| System | Resume on Power On, Resume on Game Open, BIOS Intro Background, Skip BIOS Intro, Battery | Resume on Power On, Battery | Resume on Power On, Battery | Resume on Power On, Battery | Resume on Power On, Battery |
+
+On the Konkr Pocket Block, which has no volume wheel, this is where the volume (Sound) and the
+brightness (Display) are set during a game.
 
 | Display | Gameplay |
 |---|---|
@@ -37,21 +42,28 @@ The values:
 - **Aspect Ratio**: Stretch, Fit, Pixel Perfect (SNES: 4:3, Pixel, NTSC, PAL, Stretch; Sega: Pixel,
   Core, Stretch, 4:3, Square, 16:9)
 - **CPU Clock**: Automatic, or a fixed clock from 599 to 1999 MHz, for each system on its own
-  (1399 MHz on a new card)
+  (1399 MHz on a new card on the Konkr Pocket Advance, 1800 MHz on the Konkr Pocket Block)
 - **Run-Ahead**: Off, Balanced, Responsive, Max: runs frames ahead to hide the game's own input lag
   (Balanced on a new card)
 - **Rewind**: lets L2 rewind the game (L2 turns rewinding on and off); on, on a new card
 - **Overscan** (SNES): Off, Crop 8, 12 or 16 px. **Audio Filter**: Linear, Gaussian, Cubic, Sinc,
   None. **Hi-Res Blend**: Off, Merge, Blur. **Turbo**: Off, A, B, A+B
-- **Region** (Sega): Auto, USA, Europe, Japan
+- **Region** (Sega): Auto, USA, Europe, Japan. **Region** (NES): Auto, NTSC, PAL, Dendy
 - **armGBA Core options**: BIOS (Nintendo's from the card, or armGBA's built-in), LCD Ghosting,
   Interlaced Rows, Audio Low-Pass Filter, Solar Sensor (for Boktai), Motion Controls and Rumble
   (both on, on a new card; see below)
 
+## NES, Famicom and Famicom Disk System
+
+Save states, rewind, fast forward and run-ahead all work on NES games, and Disk System games keep
+run-ahead at full speed like cartridges do. A Disk System game needs the Disk System BIOS (see
+[[BIOS]]); its first page has **Swap Disk Side** to turn the disk over when the game asks.
+
 ## Tilt, gyro and rumble cartridges
 
-Some cartridges had a motion sensor or a rumble motor inside. The console's own motion sensor and
-vibration motor stand in for them, with nothing to set up:
+Some cartridges had a motion sensor or a rumble motor inside. On the **Konkr Pocket Advance** the
+console's own motion sensor and vibration motor stand in for them, with nothing to set up (the
+Konkr Pocket Block does not have this yet):
 
 | Game | What it uses |
 |---|---|

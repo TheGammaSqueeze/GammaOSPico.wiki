@@ -14,6 +14,7 @@ The card comes with one folder per system under `roms/`:
 | Game Boy | `roms/gb/` | `.gb` |
 | Game Boy Color | `roms/gbc/` | `.gbc` |
 | Game Boy Advance | `roms/gba/` | `.gba` |
+| NES / Famicom, Famicom Disk System | `roms/nes/` | `.nes` `.unf` (cartridges), `.fds` (Disk System) |
 | Super Nintendo | `roms/snes/` | `.sfc` `.smc` |
 | Mega Drive / Genesis | `roms/genesis/` | `.md` `.gen` `.bin` `.smd` |
 | Master System | `roms/sms/` | `.sms` |
@@ -24,6 +25,11 @@ For example: `roms/gba/Advance Wars (USA).gba`, `roms/snes/Super Metroid (USA).s
 Each folder also takes `.zip` and `.7z` archives (see below). Extensions are matched in any case
 (`.GBA` works).
 
+Famicom Disk System games need the Disk System BIOS on the card as `bios/disksys.rom` (see
+[[BIOS]]); cartridges do not. NES, Famicom and Disk System games can share one folder: `nes/`,
+`famicom/` and `fds/` all hold any of them (`ROMs/nes/` for ES-DE, `Emulation/roms/nes/` for
+EmuDeck).
+
 ## Other folder names and layouts
 
 The console also knows the folder names other front ends use, matched in any case:
@@ -33,6 +39,7 @@ The console also knows the folder names other front ends use, matched in any cas
 | Game Boy | `gb`, `gameboy` |
 | Game Boy Color | `gbc`, `gameboycolor` |
 | Game Boy Advance | `gba`, `gameboyadvance` |
+| NES / Famicom, Famicom Disk System | `nes`, `famicom`, `fds` |
 | Super Nintendo | `snes`, `sfc`, `superfamicom`, `snesna` |
 | Mega Drive / Genesis | `genesis`, `megadrive`, `md`, `megadrivejp` |
 | Master System | `sms`, `mastersystem` |
@@ -102,6 +109,8 @@ An archive that cannot be used is still listed, and starting it says why:
 | Archives split into parts are not supported | join and unpack it on a computer |
 | This game is too large for this system | see the limits below |
 | This game could not be read from the card | check the card on a computer |
+| Disk System games need disksys.rom in the bios folder | put the Disk System BIOS on the card as `bios/disksys.rom` (see [[BIOS]]) |
+| This archive is too large to open | fixed in 1.0.2: update the card and the bootloader (see [[Updating and Going Back]]) |
 
 ## Names, saves and box art
 

@@ -2,6 +2,8 @@
 
 ## Themes
 
+Screenshots captured on a Konkr Pocket Advance. The themes are on the Konkr Pocket Block too.
+
 **Settings > Theme**: pick one with Left / Right, then press **A** to apply. The menu restarts in it.
 
 | Current (the default) | Classic (beta) |

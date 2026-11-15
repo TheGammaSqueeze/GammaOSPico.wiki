@@ -1,5 +1,7 @@
 **[[Home]]**
 
+Konkr Pocket Advance and Konkr Pocket Block, 1.0.2
+
 **Start**
 - [[Before You Start]]
 - [[Installing]]

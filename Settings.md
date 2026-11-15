@@ -7,8 +7,8 @@ choice, **B** goes back from a page. Each setting shows what it does on the left
 
 | Setting | What it does |
 |---|---|
-| **Brightness** | the backlight, 0 to 100 % |
-| **Volume** | 0 to 100 % |
+| **Brightness** | the backlight, 0 to 100 % (on the Konkr Pocket Block, which has no volume wheel, here or in the in-game menu) |
+| **Volume** | 0 to 100 % (on the Konkr Pocket Block, here or in the in-game menu) |
 | **Black Frame Insertion** | Off, 25 %, 50 % or 75 %: the backlight strobes for sharper motion (the screen looks darker) |
 | **Theme** | **Current** (the default), **Classic** or **GBA Indigo** (both beta). Pick one, then press **A** to apply |
 | **Colour** | the Current theme's colour, 13 of them: Blue, Indigo, Violet, Orchid, Rose, Crimson, Coral, Amber, Lime, Emerald, Teal, Sepia, Graphite |
@@ -43,6 +43,10 @@ Sapphire, Emerald, Gold, Silver and Crystal, Boktai) and shows in the menus.
 | Mute BIOS Audio | silence the start-up chime |
 | BIOS Intro on Resume | when resuming a game at power on, play the logo first |
 
+On the Konkr Pocket Block the BIOS intro is **off by default**, at power on and before a resumed
+game (Skip BIOS Intro on, BIOS Intro on Resume off): turn them the other way here to have it. On
+the Konkr Pocket Advance it plays by default.
+
 ## Game Resume
 
 ![Game resume](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/game-resume.png)
@@ -56,6 +60,6 @@ Sapphire, Emerald, Gold, Silver and Crystal, Boktai) and shows in the menus.
 
 ![About](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/about.png)
 
-The version (for example **1.0.0**), the build (the source commit it was built from, and the day),
+The version (for example **1.0.2**), the build (the source commit it was built from, and the day),
 and a reminder that GammaOS Pico is experimental, with no warranty. Quote the version when you
 compare notes with others. The same is shown over fastboot as `version-gammaos-pico`.

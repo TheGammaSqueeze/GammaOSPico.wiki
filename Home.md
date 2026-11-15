@@ -1,6 +1,7 @@
 # GammaOS Pico
 
-An offline retro handheld OS for the **Konkr Pocket Advance**, living in the console's bootloader.
+An offline retro handheld OS for the **Konkr Pocket Advance** and the **Konkr Pocket Block**,
+living in the console's bootloader. This wiki is for **GammaOS Pico 1.0.2**.
 
 ![Home](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/home.png)
 
@@ -11,6 +12,8 @@ An offline retro handheld OS for the **Konkr Pocket Advance**, living in the con
 | Game Boy Advance | armGBA (default), gpSP | `.gba` | `gba`, `gameboyadvance` |
 | Game Boy | gambatte | `.gb` | `gb`, `gameboy` |
 | Game Boy Color | gambatte | `.gbc` | `gbc`, `gameboycolor` |
+| NES / Famicom | armNES | `.nes` `.unf` | `nes`, `famicom`, `fds` |
+| Famicom Disk System | armNES | `.fds` (needs the Disk System BIOS) | `nes`, `famicom`, `fds` |
 | Super Nintendo (SNES) | snes9x | `.sfc` `.smc` | `snes`, `sfc`, `superfamicom`, `snesna` |
 | Mega Drive / Genesis | Genesis Plus GX | `.md` `.gen` `.bin` `.smd` | `genesis`, `megadrive`, `md`, `megadrivejp` |
 | Master System | Genesis Plus GX | `.sms` | `sms`, `mastersystem` |
@@ -18,6 +21,23 @@ An offline retro handheld OS for the **Konkr Pocket Advance**, living in the con
 | SG-1000 | Genesis Plus GX | `.sg` | `sg`, `sg1000`, `sg-1000` |
 
 Every system also takes its games in `.zip` and `.7z` archives. See [[Adding Games]].
+
+## Consoles
+
+| | Konkr Pocket Advance | Konkr Pocket Block |
+|---|---|---|
+| Chip | MediaTek MT6785 | MediaTek MT8786, 960 x 720 screen |
+| Supported since | 1.0.0 | 1.0.2 |
+| Bootloader slots written | `lk_a` and `lk_b` | `lk_a` (the slot the console starts from) |
+| Packages | `gammaos-pico-kpa-*` | `gammaos-pico-block-*` |
+| Bootloader (fastboot) at power on | SELECT + START + R | SELECT + START + R1 |
+| In-game menu | the Menu button | the side key |
+| Volume and brightness in a game | the volume wheel, or the in-game menu | the in-game menu (Sound, Display) |
+| Tilt, gyro and rumble | yes | not yet |
+
+Both run the same system: the same menus, emulators, saves and settings. **The same microSD card
+works in both consoles**: it holds the menus for both screens. Only the bootloader package is
+different. The screenshots in this wiki were captured on a Konkr Pocket Advance.
 
 ## Read this first
 
@@ -43,7 +63,7 @@ Every system also takes its games in `.zip` and `.7z` archives. See [[Adding Gam
 2. [[Installing]]: formatting the card, copying the files, flashing the bootloader with SP Flash Tool or mtkclient, the first start
 3. [[Adding Games]]: where games go, which files, archives, folders of your own
 4. [[Box Art]]: covers for your games
-5. [[BIOS]]: the Game Boy Advance BIOS
+5. [[BIOS]]: the Game Boy Advance and Famicom Disk System BIOS
 6. [[Using the Menu]]: the home screen, libraries, search, recently played
 7. [[Settings]]: every setting, About and the version
 8. [[In-Game Menu]]: save states, filters, rewind and every option per system

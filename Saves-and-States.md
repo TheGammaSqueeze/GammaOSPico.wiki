@@ -5,9 +5,9 @@ after the game (its file name without the extension).
 
 | What | Where |
 |---|---|
-| Battery saves (Game Boy Advance, Game Boy, Game Boy Color, Sega systems) | `saves/gba/<game>.sav` |
+| Battery saves (Game Boy Advance, Game Boy, Game Boy Color, NES, Sega systems) | `saves/gba/<game>.sav` |
 | Battery saves (SNES) | `saves/snes/<game>.srm` |
-| Save states, slots 1 to 10 | `states/armgba/` (Game Boy Advance on armGBA), `states/gba/` (gpSP, Game Boy, Game Boy Color), `states/snes/`, `states/genesis/`: `<game>.st0` to `.st9` |
+| Save states, slots 1 to 10 | `states/armgba/` (Game Boy Advance on armGBA), `states/gba/` (gpSP, Game Boy, Game Boy Color), `states/snes/`, `states/genesis/`, `states/nes/` (NES, Famicom and Disk System): `<game>.st0` to `.st9` |
 | Where you left off (Resume on Power On, Resume on Game Open) | the same folders, `<game>.sus` |
 | Game Boy palettes chosen per game | `saves/gbpal/` |
 

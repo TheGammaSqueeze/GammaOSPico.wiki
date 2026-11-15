@@ -1,1 +1,1 @@
-GammaOS Pico is an experimental custom bootloader, provided as it is, with no warranty. Use at your own risk. Feature requests, issues and pull requests are not accepted.
+GammaOS Pico, for the Konkr Pocket Advance and the Konkr Pocket Block, is an experimental custom bootloader, provided as it is, with no warranty. Use at your own risk. Feature requests, issues and pull requests are not accepted.
