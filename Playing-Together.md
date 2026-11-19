@@ -1,0 +1,58 @@
+# Playing together: Link over Bluetooth
+
+New in 1.1. Two consoles link over Bluetooth, with no cable and no network: a Konkr Pocket Advance
+and a Konkr Pocket Block work together too. **Play together** runs a game on both consoles at once,
+**Send** and **Receive** copy a game you own from one card to the other, and linked consoles share
+the time.
+
+## Play together
+
+1. On the first console (the host), go to the game in its library and press **X**, then pick
+   **Play together**. In the Classic themes: the **Link** slot, the first of the menubar, with the
+   game focused.
+2. On the second console, open the **Link** tab (Classic: the Link slot) and pick **Join a game**.
+3. The two find each other, and the game starts on both.
+
+| | |
+|---|---|
+| ![Link for a game](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/link-game.png) | ![The Link tab](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/link-tab.png) |
+
+Both consoles run the game in lockstep, frame by frame, each player on their own controller:
+
+- **NES**, **SNES**, **Mega Drive / Genesis**, **Master System** and **Game Gear**: player one on
+  the host, player two on the other console.
+- **Game Boy and Game Boy Color**: two linked Game Boys, as with a link cable (trading, link
+  battles).
+- **Game Boy Advance**: two linked machines, as with a link cable.
+
+The joining console needs the same game on its card. Games are matched by their contents, not their
+names: when the other card has the same game under another name, or another version of it, the
+console says so. Only the host can reset the game, and its reset restarts the game on both.
+
+## Send and Receive
+
+**Send** copies the focused game to the other console, which picks **Receive**. Both open on a
+notice first:
+
+![Receive](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/link-receive-notice.png)
+
+> [!IMPORTANT]
+> Only copy games you own. Copying a game you do not own may be against the law where you live.
+> Games are never copied by themselves: only when you pick Send on one console and Receive on the
+> other.
+
+## In the Classic themes
+
+The Link slot is the first one of the menubar:
+
+![Link, Classic](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/classic-link.png)
+
+## Good to know
+
+- Bluetooth is only on while a Link screen needs it, and off again afterwards: it costs nothing the
+  rest of the time.
+- Keep the consoles within a few metres of each other.
+- Bluetooth uses the same chip firmware as Wi-Fi, in the card's `bios/connsys/` folder (it comes
+  with the release).
+
+Screenshots captured on a Konkr Pocket Advance.

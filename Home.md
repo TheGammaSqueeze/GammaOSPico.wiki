@@ -1,7 +1,7 @@
 # GammaOS Pico
 
-An offline retro handheld OS for the **Konkr Pocket Advance** and the **Konkr Pocket Block**,
-living in the console's bootloader. This wiki is for **GammaOS Pico 1.0.2**.
+A retro handheld OS for the **Konkr Pocket Advance** and the **Konkr Pocket Block**, living in the
+console's bootloader. This wiki is for **GammaOS Pico 1.1.0**.
 
 ![Home](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/home.png)
 
@@ -33,7 +33,8 @@ Every system also takes its games in `.zip` and `.7z` archives. See [[Adding Gam
 | Bootloader (fastboot) at power on | SELECT + START + R | SELECT + START + R1 |
 | In-game menu | the Menu button | the side key |
 | Volume and brightness in a game | the volume wheel, or the in-game menu | the in-game menu (Sound, Display) |
-| Tilt, gyro and rumble | yes | not yet |
+| Tilt, gyro and rumble | yes | yes, from 1.1 |
+| Wi-Fi and Bluetooth | yes, from 1.1 | yes, from 1.1 |
 
 Both run the same system: the same menus, emulators, saves and settings. **The same microSD card
 works in both consoles**: it holds the menus for both screens. Only the bootloader package is
@@ -54,7 +55,9 @@ different. The screenshots in this wiki were captured on a Konkr Pocket Advance.
 > installing.** See [[Before You Start]].
 
 > [!IMPORTANT]
-> **GammaOS Pico is an offline OS, released as it is.** No accounts, no network, no store.
+> **GammaOS Pico works fully offline, and is released as it is.** Wi-Fi, Bluetooth and a
+> RetroAchievements account are optional and off until you use them; there is no store and no
+> account of its own.
 > **Feature requests, issues and pull requests are not accepted**, and there is no support channel.
 
 ## Guides
@@ -62,14 +65,17 @@ different. The screenshots in this wiki were captured on a Konkr Pocket Advance.
 1. [[Before You Start]]: what it changes, the risks, what you need
 2. [[Installing]]: formatting the card, copying the files, flashing the bootloader with SP Flash Tool or mtkclient, the first start
 3. [[Adding Games]]: where games go, which files, archives, folders of your own
-4. [[Box Art]]: covers for your games
+4. [[Box Art]]: covers for your games, by hand or from the network
 5. [[BIOS]]: the Game Boy Advance and Famicom Disk System BIOS
 6. [[Using the Menu]]: the home screen, libraries, search, recently played
 7. [[Settings]]: every setting, About and the version
 8. [[In-Game Menu]]: save states, filters, rewind and every option per system
 9. [[Buttons]]: every button and shortcut
-10. [[Themes and Languages]]
-11. [[Saves and States]]: what is written where on the card
-12. [[Card Layout]]: every folder and file on the card
-13. [[Updating and Going Back]]: new versions, and back to the stock bootloader
-14. [[Troubleshooting and FAQ]]
+10. [[Themes and Languages]]: Current, Classic and GBA Indigo, the Suspend Point List, 17 languages
+11. [[Wi-Fi]]: the Network tab, joining networks, saved networks
+12. [[RetroAchievements]]: signing in, achievements in every game, playing offline
+13. [[Playing Together]]: two consoles over Bluetooth, Send and Receive
+14. [[Saves and States]]: what is written where on the card
+15. [[Card Layout]]: every folder and file on the card
+16. [[Updating and Going Back]]: new versions, and back to the stock bootloader
+17. [[Troubleshooting and FAQ]]

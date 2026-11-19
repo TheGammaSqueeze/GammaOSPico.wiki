@@ -8,7 +8,7 @@ Screenshots captured on a Konkr Pocket Advance. The themes are on the Konkr Pock
 
 | Current (the default) | Classic (beta) |
 |---|---|
-| ![Current](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/home.png) | ![Classic](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/theme-classic.png) |
+| ![Current](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/home.png) | ![Classic](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/classic-home.png) |
 | **GBA Indigo (beta)** | **Theme setting** |
 | ![GBA Indigo](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/theme-gba-indigo.png) | ![Theme setting](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/settings-theme.png) |
 
@@ -16,12 +16,27 @@ Screenshots captured on a Konkr Pocket Advance. The themes are on the Konkr Pock
   setting. **Colour** (Settings > Colour) recolours it, in 13 colours: Blue, Indigo, Violet, Orchid, Rose,
   Crimson, Coral, Amber, Lime, Emerald, Teal, Sepia and Graphite.
 - **Classic** and **GBA Indigo** (beta): a carousel of game cards in the style of the SNES Classic,
-  with its own pages from the top bar: Display (CRT filter, 4:3 or pixel perfect, and the theme),
-  Options (Mute BIOS Audio, Mute Menu Audio, burn-in reduction, Boot to Android), Language,
-  Legal notices and the manual. START plays, SELECT sorts, X shows one system at a time, L / R jump.
-  To come back to Current, pick it on the Display page's Theme row.
+  with its own pages from the top bar: Link, Display (brightness, black frame insertion and the
+  theme), Settings (volume, Mute Menu Audio, BIOS Boot, Game Resume, Boot to Android), Language and
+  System (Date & Time, Network, About). START plays, SELECT sorts, X shows one system at a time,
+  L / R jump. To come back to Current, pick it on the Display page's Theme row.
 
-![Classic theme's Display page](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/theme-classic-display.png)
+![Classic theme's Display page](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/classic-display.png)
+
+### What the Classic themes have (1.1)
+
+The Classic themes' menubar starts with **Link** (see [[Playing Together]]), then Display,
+Settings, Language and System. System holds Date & Time, **Network** (see [[Wi-Fi]]) and About.
+
+| | |
+|---|---|
+| ![Classic home](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/classic-home.png) | ![Link](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/classic-link.png) |
+| ![Settings](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/classic-settings.png) | ![System](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/classic-system.png) |
+
+**Down** on the home opens the **Suspend Point List** under the games: the focused game's save
+states, each with its picture and when it was made. Pick one and press A to start the game from it.
+
+![The Suspend Point List](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/classic-suspend-points.png)
 
 ## Languages
 

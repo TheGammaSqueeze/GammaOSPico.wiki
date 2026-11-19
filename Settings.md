@@ -60,6 +60,6 @@ the Konkr Pocket Advance it plays by default.
 
 ![About](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/about.png)
 
-The version (for example **1.0.2**), the build (the source commit it was built from, and the day),
+The version (for example **1.1.0**), the build (the source commit it was built from, and the day),
 and a reminder that GammaOS Pico is experimental, with no warranty. Quote the version when you
 compare notes with others. The same is shown over fastboot as `version-gammaos-pico`.

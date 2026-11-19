@@ -46,6 +46,8 @@ card. Swap the card and you swap the whole setup. The same card works in both co
 
 ## What it is not
 
-GammaOS Pico is an **offline** OS: no Wi-Fi, no Bluetooth, no accounts, no store, no updates over
-the air. It is released **as it is**: **no feature requests, issues or pull requests are accepted**,
+GammaOS Pico works **fully offline**. From 1.1 it can join [[Wi-Fi]] (for [[RetroAchievements]]
+and box art from the network) and link two consoles over Bluetooth ([[Playing Together]]); both
+are off until you turn them on. There is no store, no account of its own and no updates over the
+air. It is released **as it is**: **no feature requests, issues or pull requests are accepted**,
 and there is no support channel.

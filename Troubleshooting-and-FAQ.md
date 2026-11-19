@@ -75,8 +75,10 @@ Konkr Pocket Advance it writes `lk_a` and `lk_b`, on the Konkr Pocket Block only
 **Does it change Android?** No. Only the bootloader is replaced. Android, its apps and data stay.
 Android's OTA updates may not work while GammaOS Pico is installed: update Android first.
 
-**Is there Wi-Fi, online play, achievements, a store, or updates over the air?** No. GammaOS Pico
-is an offline OS.
+**Is there Wi-Fi, online play, achievements, a store, or updates over the air?** From 1.1 there is
+[[Wi-Fi]], [[RetroAchievements]] (softcore) and box art from the network, and two consoles play
+together over Bluetooth ([[Playing Together]]); online play over the internet is not there. There
+is no store and no updates over the air: new versions come from the releases page.
 
 **Can I ask for a feature, or report a bug?** No. GammaOS Pico is released as it is, and requests
 are not accepted.

@@ -12,7 +12,11 @@
 | `gammaos/recent.txt` | the recently played list |
 | `gammaos/archives.idx` | what each .zip / .7z holds, so they are not opened at every power on |
 | `gammaos/cart_header.bin`, `gammaos/blackbox.bin` | the boot logo's cartridge header, and a record kept for diagnosing crashes |
-| `cores/` | the emulators (`armgba-pico`, `gpsp-pico`, `gambatte-pico`, `snes9x-pico`, `genesis-plus-gx-pico`, `armnes-pico`) |
+| `cores/` | the emulators (`armgba-pico`, `gpsp-pico`, `gambatte-pico`, `snes9x-pico`, `genesis-plus-gx-pico`, `armnes-pico`) and RetroAchievements (`ra-pico`) |
+| `gammaos/net/` | your saved Wi-Fi networks (`wifi.dat`, scrambled for this console), whether Wi-Fi was on, and what box art lookups remembered (see [[Wi-Fi]]) |
+| `gammaos/ra/` | your RetroAchievements account (scrambled for this console), unlocks waiting to be sent, badges and the sets kept for playing offline (see [[RetroAchievements]]) |
+| `bios/connsys/` | the Wi-Fi and Bluetooth chip's firmware for both consoles (comes with each release; leave it as it is) |
+| `bios/certs/` | the trusted roots HTTPS connections are checked against (comes with each release) |
 | `bios/gba_bios.bin` | your Game Boy Advance BIOS (see [[BIOS]]) |
 | `bios/disksys.rom` | your Famicom Disk System BIOS (see [[BIOS]]) |
 | `roms/<system>/` | your games (see [[Adding Games]]) |
@@ -26,5 +30,6 @@ deleted with the console off; they are made again with defaults.
 The same card works in the Konkr Pocket Advance and the Konkr Pocket Block: it can move from one
 console to the other with its games, saves and settings.
 
-When updating, copying a new card package over the card replaces the menu, the emulators and the
-languages, and leaves your games, saves, states, settings and `folders.txt` as they are.
+When updating, copying a new card package over the card replaces the menu, the emulators, the
+languages, `bios/connsys/` and `bios/certs/`, and leaves your games, saves, states, settings,
+`folders.txt`, `gammaos/net/` and `gammaos/ra/` as they are.

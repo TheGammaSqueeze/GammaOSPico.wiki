@@ -12,6 +12,7 @@ Its first page:
 | Row | |
 |---|---|
 | Resume | back to the game |
+| Achievements | the game's RetroAchievements and their settings (see [[RetroAchievements]]); No set for a game without one |
 | Save state, Load state | Left / Right pick the slot (1 to 10), A saves or loads. Saving writes to the card while the game plays on |
 | Display, Sound, Gameplay, System | pages of settings (below) |
 | Reset game | restart the game |
@@ -24,7 +25,7 @@ The pages hold what each emulator offers:
 |---|---|---|---|---|---|
 | Display | Brightness, LCD Filter, Aspect Ratio, Color Correction, BFI, Show FPS | Brightness, LCD Filter, Aspect Ratio, Palette (Game Boy), Color Correction, Correction Mode, Dark Filter, BFI, Show FPS | Brightness, Aspect Ratio, LCD Filter, BFI, Show FPS | Brightness, LCD Filter, Aspect Ratio, Overscan, Hi-Res Blend, BFI, Show FPS | Brightness, Aspect Ratio, LCD Filter, BFI, Show FPS |
 | Sound | Volume | Volume | Volume | Volume, Audio Filter | Volume |
-| Gameplay | CPU Clock, Run-Ahead, Rewind, Benchmark, GBA Core (armGBA or gpSP), Core options, Latency LED, Panel Refresh | CPU Clock, Run-Ahead, Rewind | CPU Clock, Run-Ahead, Rewind, Region, Refresh Rate | CPU Clock, Run-Ahead, Rewind, Turbo (auto-fire), Benchmark, Panel Refresh | CPU Clock, Run-Ahead, Rewind, Region, Refresh Rate |
+| Gameplay | CPU Clock, Run-Ahead, Rewind, Benchmark, GBA Core (armGBA or gpSP), Core options, Latency LED, Panel Refresh | CPU Clock, Run-Ahead, Rewind, Core options | CPU Clock, Run-Ahead, Rewind, Region, Refresh Rate, Core options | CPU Clock, Run-Ahead, Rewind, Turbo (auto-fire), Benchmark, Panel Refresh, Core options | CPU Clock, Run-Ahead, Rewind, Region, Refresh Rate, Core options |
 | System | Resume on Power On, Resume on Game Open, BIOS Intro Background, Skip BIOS Intro, Battery | Resume on Power On, Battery | Resume on Power On, Battery | Resume on Power On, Battery | Resume on Power On, Battery |
 
 On the Konkr Pocket Block, which has no volume wheel, this is where the volume (Sound) and the
@@ -53,6 +54,21 @@ The values:
   Interlaced Rows, Audio Low-Pass Filter, Solar Sensor (for Boktai), Motion Controls and Rumble
   (both on, on a new card; see below)
 
+## Every emulator's own options
+
+New in 1.1: **Gameplay > Core options** is there for every system, with the options each emulator
+has itself (cropping among them), kept for each system. snes9x's, for example:
+
+![snes9x's options](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/core-options-snes.png)
+
+## The Classic themes' own in-game menu
+
+New in 1.1: in the Classic themes the in-game menu is a sheet in the menu's own look, with its pages
+as tabs along the top (L and R move between them): the first page, Display, Sound, Gameplay,
+System, Core options and Achievements.
+
+![The Classic in-game menu](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/classic-igm.png)
+
 ## NES, Famicom and Famicom Disk System
 
 Save states, rewind, fast forward and run-ahead all work on NES games, and Disk System games keep
@@ -61,9 +77,9 @@ run-ahead at full speed like cartridges do. A Disk System game needs the Disk Sy
 
 ## Tilt, gyro and rumble cartridges
 
-Some cartridges had a motion sensor or a rumble motor inside. On the **Konkr Pocket Advance** the
-console's own motion sensor and vibration motor stand in for them, with nothing to set up (the
-Konkr Pocket Block does not have this yet):
+Some cartridges had a motion sensor or a rumble motor inside. The console's own motion sensor and
+vibration motor stand in for them, with nothing to set up, on the **Konkr Pocket Advance** and,
+from 1.1, the **Konkr Pocket Block**:
 
 | Game | What it uses |
 |---|---|
