@@ -13,6 +13,7 @@ Its first page:
 |---|---|
 | Resume | back to the game |
 | Achievements | the game's RetroAchievements and their settings (see [[RetroAchievements]]); No set for a game without one |
+| Cheats | the game's cheats, each on or off (see [[Cheats]]); only for a game that has some |
 | Save state, Load state | Left / Right pick the slot (1 to 10), A saves or loads. Saving writes to the card while the game plays on |
 | Display, Sound, Gameplay, System | pages of settings (below) |
 | Reset game | restart the game |
@@ -25,7 +26,7 @@ The pages hold what each emulator offers:
 |---|---|---|---|---|---|
 | Display | Brightness, LCD Filter, Aspect Ratio, Color Correction, BFI, Show FPS | Brightness, LCD Filter, Aspect Ratio, Palette (Game Boy), Color Correction, Correction Mode, Dark Filter, BFI, Show FPS | Brightness, Aspect Ratio, LCD Filter, BFI, Show FPS | Brightness, LCD Filter, Aspect Ratio, Overscan, Hi-Res Blend, BFI, Show FPS | Brightness, Aspect Ratio, LCD Filter, BFI, Show FPS |
 | Sound | Volume | Volume | Volume | Volume, Audio Filter | Volume |
-| Gameplay | CPU Clock, Run-Ahead, Rewind, Benchmark, GBA Core (armGBA or gpSP), Core options, Latency LED, Panel Refresh | CPU Clock, Run-Ahead, Rewind, Core options | CPU Clock, Run-Ahead, Rewind, Region, Refresh Rate, Core options | CPU Clock, Run-Ahead, Rewind, Turbo (auto-fire), Benchmark, Panel Refresh, Core options | CPU Clock, Run-Ahead, Rewind, Region, Refresh Rate, Core options |
+| Gameplay | CPU Clock, Run-Ahead, Rewind, Benchmark, GBA Core (armGBA or gpSP), Core options, Latency LED, Panel Refresh | CPU Clock, Run-Ahead, Rewind, Core options | CPU Clock, Run-Ahead, Rewind, Region, Refresh Rate, Core options | CPU Clock, Run-Ahead, Rewind, Turbo (auto-fire), Benchmark, Panel Refresh, SNES Core (snes9x or armSNES), Core options | CPU Clock, Run-Ahead, Rewind, Region, Refresh Rate, Core options |
 | System | Resume on Power On, Resume on Game Open, BIOS Intro Background, Skip BIOS Intro, Battery | Resume on Power On, Battery | Resume on Power On, Battery | Resume on Power On, Battery | Resume on Power On, Battery |
 
 On the Konkr Pocket Block, which has no volume wheel, this is where the volume (Sound) and the
@@ -57,15 +58,26 @@ The values:
 ## Every emulator's own options
 
 New in 1.1: **Gameplay > Core options** is there for every system, with the options each emulator
-has itself (cropping among them), kept for each system. snes9x's, for example:
+has itself (cropping among them), kept for each system (and for each SNES core: snes9x's and
+armSNES's apart). snes9x's, for example:
 
 ![snes9x's options](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/core-options-snes.png)
+
+## Two SNES cores
+
+New in 1.1.1: **Gameplay > SNES Core** picks the SNES emulator for the games that follow: **snes9x** (the
+default) or **armSNES**, Magnominus's accurate SNES emulator (a port of ares), as **GBA Core** picks
+armGBA or gpSP. The change applies from the next game started. Each core keeps its own save states
+and core options, since one core's states do not load in the other. armSNES needs the console's
+full clock; snes9x plays the games whose chips need firmware files (DSP-1 to DSP-4, ST010, ST011,
+Cx4, ST018), which armSNES does not start without them. A [[Playing Together]] session always runs
+snes9x on both consoles.
 
 ## The Classic themes' own in-game menu
 
 New in 1.1: in the Classic themes the in-game menu is a sheet in the menu's own look, with its pages
 as tabs along the top (L and R move between them): the first page, Display, Sound, Gameplay,
-System, Core options and Achievements.
+System, Core options, Achievements and Cheats.
 
 ![The Classic in-game menu](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/classic-igm.png)
 

@@ -17,7 +17,7 @@ Download the latest version's zips **for your console** from the
 | The bootloader and the packages to flash it | `gammaos-pico-kpa-<version>-flash.zip` | `gammaos-pico-block-<version>-flash.zip` |
 | Windows only: SP Flash Tool v5.1924 and MediaTek's USB driver | `gammaos-pico-kpa-windows-tools.zip` | `gammaos-pico-block-windows-tools.zip` |
 
-The latest version is **1.1.0**. Both consoles' sdcard zips hold the same card, which works in
+The latest version is **1.1.1**. Both consoles' sdcard zips hold the same card, which works in
 either console. The flash zips are not interchangeable: use the one for your console.
 
 ## 1. Format the microSD card (FAT32 or exFAT)

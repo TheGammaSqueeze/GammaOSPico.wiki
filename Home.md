@@ -1,7 +1,7 @@
 # GammaOS Pico
 
 A retro handheld OS for the **Konkr Pocket Advance** and the **Konkr Pocket Block**, living in the
-console's bootloader. This wiki is for **GammaOS Pico 1.1.0**.
+console's bootloader. This wiki is for **GammaOS Pico 1.1.1**.
 
 ![Home](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/home.png)
 
@@ -70,12 +70,13 @@ different. The screenshots in this wiki were captured on a Konkr Pocket Advance.
 6. [[Using the Menu]]: the home screen, libraries, search, recently played
 7. [[Settings]]: every setting, About and the version
 8. [[In-Game Menu]]: save states, filters, rewind and every option per system
-9. [[Buttons]]: every button and shortcut
-10. [[Themes and Languages]]: Current, Classic and GBA Indigo, the Suspend Point List, 17 languages
-11. [[Wi-Fi]]: the Network tab, joining networks, saved networks
-12. [[RetroAchievements]]: signing in, achievements in every game, playing offline
-13. [[Playing Together]]: two consoles over Bluetooth, Send and Receive
-14. [[Saves and States]]: what is written where on the card
-15. [[Card Layout]]: every folder and file on the card
-16. [[Updating and Going Back]]: new versions, and back to the stock bootloader
-17. [[Troubleshooting and FAQ]]
+9. [[Cheats]]: the cheat database on the card, your own .cht files, the codes each system takes
+10. [[Buttons]]: every button and shortcut
+11. [[Themes and Languages]]: Current, Classic and GBA Indigo, the Suspend Point List, 17 languages
+12. [[Wi-Fi]]: the Network tab, joining networks, saved networks
+13. [[RetroAchievements]]: signing in, achievements in every game, playing offline
+14. [[Playing Together]]: two consoles over Bluetooth, Send and Receive
+15. [[Saves and States]]: what is written where on the card
+16. [[Card Layout]]: every folder and file on the card
+17. [[Updating and Going Back]]: new versions, and back to the stock bootloader
+18. [[Troubleshooting and FAQ]]

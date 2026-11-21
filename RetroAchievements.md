@@ -75,7 +75,7 @@ back.
 ## About this client
 
 GammaOS Pico talks to RetroAchievements as itself, with its own user agent (for example
-`GammaOS-Pico/1.1.0 (LK; armGBA v1.7) rcheevos/12.3.0`, naming the core that runs the game), using
+`GammaOS-Pico/1.1.1 (LK; armGBA v1.8.1) rcheevos/12.3.0`, naming the core that runs the game), using
 RetroAchievements' own rcheevos library. It never presents itself as another client.
 
 Screenshots captured on a Konkr Pocket Advance.

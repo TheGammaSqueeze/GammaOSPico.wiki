@@ -1,6 +1,6 @@
 **[[Home]]**
 
-Konkr Pocket Advance and Konkr Pocket Block, 1.1.0
+Konkr Pocket Advance and Konkr Pocket Block, 1.1.1
 
 **Start**
 - [[Before You Start]]
@@ -15,6 +15,7 @@ Konkr Pocket Advance and Konkr Pocket Block, 1.1.0
 - [[Using the Menu]]
 - [[Settings]]
 - [[In-Game Menu]]
+- [[Cheats]]
 - [[Buttons]]
 - [[Themes and Languages]]
 
