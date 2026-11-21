@@ -13,6 +13,7 @@
 | `gammaos/archives.idx` | what each .zip / .7z holds, so they are not opened at every power on |
 | `gammaos/cart_header.bin`, `gammaos/blackbox.bin` | the boot logo's cartridge header, and a record kept for diagnosing crashes |
 | `cores/` | the emulators (`armgba-pico`, `gpsp-pico`, `gambatte-pico`, `snes9x-pico`, `armsnes-pico`, `genesis-plus-gx-pico`, `armnes-pico`) and RetroAchievements (`ra-pico`) |
+| `gammaos/controls/` | your button maps: one file per system (`gba.map`, `snes.map`...) and, in a folder per system, a game's own when you gave it one ([[Buttons]]) |
 | `gammaos/cheats/` | the cheat database (one `.gcd` file per system) and, in a folder per system, your own `.cht` files and the cheats you turned on ([[Cheats]]) |
 | `gammaos/net/` | your saved Wi-Fi networks (`wifi.dat`, scrambled for this console), whether Wi-Fi was on, and what box art lookups remembered (see [[Wi-Fi]]) |
 | `gammaos/ra/` | your RetroAchievements account (scrambled for this console), unlocks waiting to be sent, badges and the sets kept for playing offline (see [[RetroAchievements]]) |
