@@ -13,7 +13,7 @@ Its first page:
 |---|---|
 | Resume | back to the game |
 | Achievements | the game's RetroAchievements and their settings (see [[RetroAchievements]]); No set for a game without one |
-| Cheats | the game's cheats, each on or off (see [[Cheats]]); only for a game that has some |
+| Cheats | the game's cheats, each on or off, and the list they come from (see [[Cheats]]) |
 | Save state, Load state | Left / Right pick the slot (1 to 10), A saves or loads. Saving writes to the card while the game plays on |
 | Display, Sound, Gameplay, System | pages of settings (below) |
 | Reset game | restart the game |
