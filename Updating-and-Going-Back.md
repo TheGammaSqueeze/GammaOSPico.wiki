@@ -16,7 +16,7 @@ each release says what changed.
    `fastboot/flash_gammaos.bat` (Windows) or `fastboot/flash_gammaos.sh` (Linux) from your
    console's new `-flash.zip` (`gammaos-pico-kpa-` or `gammaos-pico-block-`). SP Flash Tool and
    mtkclient work too, exactly as in [[Installing]]. The
-   [GammaOS Pico Tool](https://github.com/TheGammaSqueeze/GammaOSPico-Tool) (1.1.1 for a 1.1.1 card) does
+   [GammaOS Pico Tool](https://github.com/TheGammaSqueeze/GammaOSPico-Tool) (1.0.3 or later; the latest, 1.1.1, recommended) does
    the same from its Console page, with a backup first.
 3. Check **Settings > About** shows the new version.
 
