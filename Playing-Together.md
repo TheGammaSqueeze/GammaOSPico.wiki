@@ -32,7 +32,9 @@ restarts the game on both.
 
 For the link cable systems (Game Boy, Game Boy Color, Game Boy Advance) each console plays its own
 game, as two consoles with a cable would: Pokemon Red on one and Pokemon Green on the other, or the
-same game on both. Since 1.1.2 each console needs only the game it plays.
+same game on both. Since 1.1.2 each console needs only the game it plays. Starting a session is near
+instant: what the consoles exchange crosses packed (a Game Boy Advance start takes well under a
+second).
 
 ## From inside a game (Game Boy, Game Boy Color, Game Boy Advance)
 
@@ -44,6 +46,9 @@ from where the game is, with no save going anywhere:
 | Host a Session | this console waits for a friend while the menu is open (**Stop Hosting** to stop) |
 | Join a Session | the consoles nearby hosting a game that links with yours: Left / Right pick one, **A** joins |
 | Leave the Session | in a session: it ends, and each console's game carries on alone |
+
+While a start takes longer, the page shows how far it has got, the speed and the time left; **B**
+cancels on either console, and both games carry on.
 
 | | |
 |---|---|
