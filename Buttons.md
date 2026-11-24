@@ -36,8 +36,8 @@ The Konkr Pocket Block has no volume wheel: set the volume and the brightness in
 | Button | |
 |---|---|
 | **Menu** (Konkr Pocket Advance), **the side key** (Konkr Pocket Block) | the in-game menu; hold 1.5 s to go back to the menu |
-| **R2** | fast forward on / off |
-| **L2** | rewind on / off |
+| **R2** | fast forward on / off (its top speed: **Fast Forward Speed**, see [[In-Game Menu]]) |
+| **L2** (hold) | rewind, while held |
 | **SELECT + START + L + R** (hold) | restart the game |
 | **Volume wheel** (Konkr Pocket Advance) | volume; with SELECT held, brightness |
 | **X / Y** | auto-fire B / A (Game Boy, Game Boy Color and Game Boy Advance) |

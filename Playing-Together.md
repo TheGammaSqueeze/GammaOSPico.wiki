@@ -25,9 +25,30 @@ Both consoles run the game in lockstep, frame by frame, each player on their own
   battles).
 - **Game Boy Advance**: two linked machines, as with a link cable.
 
-The joining console needs the same game on its card. Games are matched by their contents, not their
-names: when the other card has the same game under another name, or another version of it, the
-console says so. Only the host can reset the game, and its reset restarts the game on both.
+For NES, SNES and the Sega consoles the joining console needs the same game on its card. Games are
+matched by their contents, not their names: when the other card has the same game under another
+name, or another version of it, the console says so. Only the host can reset the game, and its reset
+restarts the game on both.
+
+For the link cable systems (Game Boy, Game Boy Color, Game Boy Advance) each console plays its own
+game, as two consoles with a cable would: Pokemon Red on one and Pokemon Green on the other, or the
+same game on both. Since 1.1.2 each console needs only the game it plays.
+
+## From inside a game (Game Boy, Game Boy Color, Game Boy Advance)
+
+New in 1.1.2. The in-game menu's **Netplay** page (a tab in the Classic themes) starts a session
+from where the game is, with no save going anywhere:
+
+| Row | |
+|---|---|
+| Host a Session | this console waits for a friend while the menu is open (**Stop Hosting** to stop) |
+| Join a Session | the consoles nearby hosting a game that links with yours: Left / Right pick one, **A** joins |
+| Leave the Session | in a session: it ends, and each console's game carries on alone |
+
+When the other console leaves or goes out of reach, the session ends and your game plays on. A
+console in a game and one on the **Link** screen find each other either way round. Not available in
+RetroAchievements hardcore; in softcore, achievements stop for the rest of that game once a session
+starts in it (start the game again to have them back).
 
 ## Send and Receive
 

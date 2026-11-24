@@ -15,6 +15,7 @@ Its first page:
 | Achievements | the game's RetroAchievements and their settings (see [[RetroAchievements]]); No set for a game without one |
 | Cheats | the game's cheats, each on or off, and the list they come from (see [[Cheats]]) |
 | Controls | which button plays which of the game's buttons, and the hotkeys (see [[Buttons]]) |
+| Netplay | Game Boy, Game Boy Color and Game Boy Advance: play together from where the game is (see [[Playing Together]]) |
 | Save state, Load state | Left / Right pick the slot (1 to 10), A saves or loads. Saving writes to the card while the game plays on |
 | Display, Sound, Gameplay, System | pages of settings (below) |
 | Reset game | restart the game |
@@ -27,7 +28,7 @@ The pages hold what each emulator offers:
 |---|---|---|---|---|---|
 | Display | Brightness, LCD Filter, Aspect Ratio, Color Correction, BFI, Show FPS | Brightness, LCD Filter, Aspect Ratio, Palette (Game Boy), Color Correction, Correction Mode, Dark Filter, BFI, Show FPS | Brightness, Aspect Ratio, LCD Filter, BFI, Show FPS | Brightness, LCD Filter, Aspect Ratio, Overscan, Hi-Res Blend, BFI, Show FPS | Brightness, Aspect Ratio, LCD Filter, BFI, Show FPS |
 | Sound | Volume | Volume | Volume | Volume, Audio Filter | Volume |
-| Gameplay | CPU Clock, Run-Ahead, Rewind, Benchmark, GBA Core (armGBA or gpSP), Core options, Latency LED, Panel Refresh | CPU Clock, Run-Ahead, Rewind, Core options | CPU Clock, Run-Ahead, Rewind, Region, Refresh Rate, Core options | CPU Clock, Run-Ahead, Rewind, Turbo (auto-fire), Benchmark, Panel Refresh, SNES Core (snes9x or armSNES), Core options | CPU Clock, Run-Ahead, Rewind, Region, Refresh Rate, Core options |
+| Gameplay | CPU Clock, Run-Ahead, Rewind, Fast Forward Speed, Benchmark, GBA Core (armGBA or gpSP), Core options, Latency LED, Panel Refresh | CPU Clock, Run-Ahead, Rewind, Fast Forward Speed, Core options | CPU Clock, Run-Ahead, Rewind, Fast Forward Speed, Region, Refresh Rate, Core options | CPU Clock, Run-Ahead, Rewind, Turbo (auto-fire), Fast Forward Speed, Benchmark, Panel Refresh, SNES Core (snes9x or armSNES), Core options | CPU Clock, Run-Ahead, Rewind, Fast Forward Speed, Region, Refresh Rate, Core options |
 | System | Resume on Power On, Resume on Game Open, BIOS Intro Background, Skip BIOS Intro, Battery | Resume on Power On, Battery | Resume on Power On, Battery | Resume on Power On, Battery | Resume on Power On, Battery |
 
 On the Konkr Pocket Block, which has no volume wheel, this is where the volume (Sound) and the
@@ -48,7 +49,10 @@ The values:
   (1399 MHz on a new card on the Konkr Pocket Advance, 1800 MHz on the Konkr Pocket Block)
 - **Run-Ahead**: Off, Balanced, Responsive, Max: runs frames ahead to hide the game's own input lag
   (Balanced on a new card)
-- **Rewind**: lets L2 rewind the game (L2 turns rewinding on and off); on, on a new card
+- **Rewind**: lets L2 rewind the game (it rewinds while L2 is held; the Controls page can make a
+  press turn it on and off instead); on, on a new card
+- **Fast Forward Speed**: Unlimited (as fast as the console goes), or at most 2x to 10x; Unlimited
+  on a new card. Fast forward itself is R2
 - **Overscan** (SNES): Off, Crop 8, 12 or 16 px. **Audio Filter**: Linear, Gaussian, Cubic, Sinc,
   None. **Hi-Res Blend**: Off, Merge, Blur. **Turbo**: Off, A, B, A+B
 - **Region** (Sega): Auto, USA, Europe, Japan. **Region** (NES): Auto, NTSC, PAL, Dendy
