@@ -45,6 +45,10 @@ from where the game is, with no save going anywhere:
 | Join a Session | the consoles nearby hosting a game that links with yours: Left / Right pick one, **A** joins |
 | Leave the Session | in a session: it ends, and each console's game carries on alone |
 
+| | |
+|---|---|
+| ![Netplay](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/igm-netplay.png) | ![A session](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/igm-netplay-session.png) |
+
 When the other console leaves or goes out of reach, the session ends and your game plays on. A
 console in a game and one on the **Link** screen find each other either way round. Not available in
 RetroAchievements hardcore; in softcore, achievements stop for the rest of that game once a session

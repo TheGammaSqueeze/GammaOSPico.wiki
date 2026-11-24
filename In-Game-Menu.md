@@ -53,6 +53,8 @@ The values:
   press turn it on and off instead); on, on a new card
 - **Fast Forward Speed**: Unlimited (as fast as the console goes), or at most 2x to 10x; Unlimited
   on a new card. Fast forward itself is R2
+
+![Fast Forward Speed](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/igm-gameplay-ff.png)
 - **Overscan** (SNES): Off, Crop 8, 12 or 16 px. **Audio Filter**: Linear, Gaussian, Cubic, Sinc,
   None. **Hi-Res Blend**: Off, Merge, Blur. **Turbo**: Off, A, B, A+B
 - **Region** (Sega): Auto, USA, Europe, Japan. **Region** (NES): Auto, NTSC, PAL, Dendy
