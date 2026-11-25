@@ -89,7 +89,7 @@ Two things differ between the consoles:
 | | Konkr Pocket Advance | Konkr Pocket Block |
 |---|---|---|
 | Scatter file in `spflash/gammaos/` | **`MT6785_Android_scatter.txt`** | **`MT6768_Android_scatter.txt`** |
-| Ticked | **only lk_a and lk_b** | **only lk_a** |
+| Ticked | **only lk_a, lk_b, tee_a and tee_b** | **only lk_a, lk_b, tee_a and tee_b** |
 
 1. Unzip the windows-tools zip and run **`MediaTek USB driver/MTK Driver Setup.exe`** once to
    install the driver (restart if Windows asks).
@@ -98,7 +98,8 @@ Two things differ between the consoles:
 3. **Scatter-loading File**: click **Browse** (not the history list) and pick your console's
    scatter file in `spflash/gammaos/` (the table above).
 4. Set the mode to **Download Only**. Check that only the partitions in the table above are
-   ticked: **lk_a and lk_b** on the Konkr Pocket Advance, **lk_a** alone on the Konkr Pocket Block.
+   ticked: **lk_a, lk_b, tee_a and tee_b** on both consoles (packages before 1.2.0 have no tee, and
+   only lk_a on the Konkr Pocket Block).
 
    > [!CAUTION]
    > **Never** use **Format All + Download** or **Firmware Upgrade**: they rewrite the whole
@@ -131,8 +132,8 @@ package, and plug the console in when mtkclient waits for it. When it reports **
 console. If mtkclient never connects, stop ModemManager while flashing
 (`sudo systemctl stop ModemManager`).
 
-The script in each console's flash package writes what that console needs (`lk_a` and `lk_b` on
-the Konkr Pocket Advance, `lk_a` on the Konkr Pocket Block).
+The script in each console's flash package writes what that console needs (`lk_a`, `lk_b`, `tee_a`
+and `tee_b` on both consoles since 1.2.0).
 
 > [!NOTE]
 > mtkclient has **not yet been tested** on either console. It writes the same partitions with the

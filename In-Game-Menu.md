@@ -100,10 +100,10 @@ Scanlines at 2.67x, enlarged.
 
 ## Big Core
 
-New in 1.2.0, and only for a console whose secure firmware has the optional multi-core patch
-(`tools/konkr/firmware` in the [source](https://github.com/TheGammaSqueeze/lk-mt6785), which has
-its own instructions; a mistake there needs SP Flash Tool to recover, so read them first). Without
-the patch both rows read "Not available" and the console works as it always did.
+New in 1.2.0. It needs the secure firmware that 1.2.0's flash packages and GammaOS Pico Tool 1.2.0
+install beside the bootloader (see [Before you start](Before-You-Start)). A console updated with
+an older Tool, which writes the bootloader only, shows both rows as "Not available" and works as
+it always did until the secure firmware is written too.
 
 - **Big Core** (off on a new card, kept per system): from the next game start, the game's
   emulation runs on one of the console's big CPU cores, while the picture, the sound and the menus

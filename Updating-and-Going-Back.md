@@ -29,11 +29,11 @@ Update the card and the bootloader together: a version's bootloader and card bel
 
 ## Going back to the stock bootloader
 
-The flash package has the console's **stock bootloader** too (BW03 on the Konkr Pocket Advance,
+The flash package has the console's **stock bootloader and secure firmware** too (BW03 on the Konkr Pocket Advance,
 V02 on the Konkr Pocket Block). Flash it the same way, from:
 
 - `spflash/stock/` (SP Flash Tool v5, Windows, from the windows-tools package; Download Only,
-  lk_a and lk_b ticked on the Konkr Pocket Advance, lk_a alone on the Konkr Pocket Block)
+  lk_a, lk_b, tee_a and tee_b ticked)
 - `mtkclient/flash_stock.sh` (Linux)
 - `fastboot/flash_stock.bat` or `.sh` (from GammaOS Pico's bootloader)
 

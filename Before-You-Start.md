@@ -2,10 +2,19 @@
 
 ## What GammaOS Pico changes
 
-GammaOS Pico replaces **one thing** on the console: its **bootloader** (the LK). On the **Konkr
-Pocket Advance** it is written to both of its slots, `lk_a` and `lk_b`; on the **Konkr Pocket
-Block** to `lk_a`, the slot the console starts from. Android, your Android apps and data, and every
-other partition stay as they are.
+GammaOS Pico replaces the console's **bootloader** (the LK) and, since 1.2.0, changes one
+instruction of its **secure firmware** (the tee). On both consoles each is written
+to both of its slots: the bootloader to `lk_a` and `lk_b`, the secure firmware to `tee_a` and
+`tee_b` (before 1.2.0 the Konkr Pocket Block got `lk_a` only). Android,
+your Android apps and data, and every other partition stay as they are.
+
+The secure firmware written is the console's own stock one (BW03 on the Konkr Pocket Advance, V02
+on the Konkr Pocket Block) with the one change that lets the bootloader use the console's other
+CPU cores (the [Big Core](In-Game-Menu#big-core) option). Android starts with it as before, and
+going back to stock puts the stock one back. If your console's Android is another firmware
+version, know that you get this version's secure firmware, and this version's stock one when you
+go back, not the one your console had. A secure firmware the console cannot start leaves it dark
+until SP Flash Tool or mtkclient write a working one.
 
 - **With the GammaOS Pico microSD card in**, the console starts GammaOS Pico.
 - **Without it** (or after **Boot to Android** in the menu), it starts Android as before.

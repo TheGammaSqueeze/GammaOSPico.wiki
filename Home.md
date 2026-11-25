@@ -28,7 +28,8 @@ Every system also takes its games in `.zip` and `.7z` archives. See [[Adding Gam
 |---|---|---|
 | Chip | MediaTek MT6785 | MediaTek MT8786, 960 x 720 screen |
 | Supported since | 1.0.0 | 1.0.2 |
-| Bootloader slots written | `lk_a` and `lk_b` | `lk_a` (the slot the console starts from) |
+| Bootloader slots written | `lk_a` and `lk_b` | `lk_a` and `lk_b` (`lk_a` only before 1.2.0) |
+| Secure firmware written (since 1.2.0) | `tee_a` and `tee_b` | `tee_a` and `tee_b` |
 | Packages | `gammaos-pico-kpa-*` | `gammaos-pico-block-*` |
 | Bootloader (fastboot) at power on | SELECT + START + R | SELECT + START + R1 |
 | In-game menu | the Menu button | the side key |
