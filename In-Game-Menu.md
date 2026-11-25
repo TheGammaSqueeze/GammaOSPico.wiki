@@ -26,9 +26,9 @@ The pages hold what each emulator offers:
 
 | Page | Game Boy Advance | Game Boy / Game Boy Color | NES / Famicom Disk System | SNES | Mega Drive, Master System, Game Gear, SG-1000 |
 |---|---|---|---|---|---|
-| Display | Brightness, LCD Filter, Aspect Ratio, Color Correction, BFI, Show FPS | Brightness, LCD Filter, Aspect Ratio, Palette (Game Boy), Color Correction, Correction Mode, Dark Filter, BFI, Show FPS | Brightness, Aspect Ratio, LCD Filter, BFI, Show FPS | Brightness, LCD Filter, Aspect Ratio, Overscan, Hi-Res Blend, BFI, Show FPS | Brightness, Aspect Ratio, LCD Filter, BFI, Show FPS |
+| Display | Brightness, LCD Filter, Filter Alignment, Aspect Ratio, Integer Scale, Custom Width, Custom Height, Color Correction, BFI, Show FPS | Brightness, LCD Filter, Filter Alignment, Aspect Ratio, Integer Scale, Custom Width, Custom Height, Palette (Game Boy), Color Correction, Correction Mode, Dark Filter, BFI, Show FPS | Brightness, Aspect Ratio, Integer Scale, Custom Width, Custom Height, LCD Filter, Filter Alignment, BFI, Show FPS | Brightness, LCD Filter, Filter Alignment, Aspect Ratio, Integer Scale, Custom Width, Custom Height, Overscan, Hi-Res Blend, BFI, Show FPS | Brightness, Aspect Ratio, Integer Scale, Custom Width, Custom Height, LCD Filter, Filter Alignment, BFI, Show FPS |
 | Sound | Volume | Volume | Volume | Volume, Audio Filter | Volume |
-| Gameplay | CPU Clock, Run-Ahead, Rewind, Fast Forward Speed, Benchmark, GBA Core (armGBA or gpSP), Core options, Latency LED, Panel Refresh | CPU Clock, Run-Ahead, Rewind, Fast Forward Speed, Core options | CPU Clock, Run-Ahead, Rewind, Fast Forward Speed, Region, Refresh Rate, Core options | CPU Clock, Run-Ahead, Rewind, Turbo (auto-fire), Fast Forward Speed, Benchmark, Panel Refresh, SNES Core (snes9x or armSNES), Core options | CPU Clock, Run-Ahead, Rewind, Fast Forward Speed, Region, Refresh Rate, Core options |
+| Gameplay | CPU Clock, Run-Ahead, Rewind, Fast Forward Speed, Big Core, Big Core Clock, Benchmark, GBA Core (armGBA or gpSP), Core options, Latency LED, Panel Refresh | CPU Clock, Run-Ahead, Rewind, Fast Forward Speed, Big Core, Big Core Clock, Core options | CPU Clock, Run-Ahead, Rewind, Fast Forward Speed, Big Core, Big Core Clock, Region, Refresh Rate, Core options | CPU Clock, Run-Ahead, Rewind, Turbo (auto-fire), Fast Forward Speed, Big Core, Big Core Clock, Benchmark, Panel Refresh, SNES Core (snes9x or armSNES), Core options | CPU Clock, Run-Ahead, Rewind, Fast Forward Speed, Big Core, Big Core Clock, Region, Refresh Rate, Core options |
 | System | Resume on Power On, Resume on Game Open, BIOS Intro Background, Skip BIOS Intro, Battery | Resume on Power On, Battery | Resume on Power On, Battery | Resume on Power On, Battery | Resume on Power On, Battery |
 
 On the Konkr Pocket Block, which has no volume wheel, this is where the volume (Sound) and the
@@ -43,8 +43,13 @@ brightness (Display) are set during a game.
 The values:
 
 - **LCD Filter**: Off, Scanlines, LCD Grid, Dot Matrix, LCD1x, LCD3x (Sega: Grid, Grid+)
-- **Aspect Ratio**: Stretch, Fit, Pixel Perfect (SNES: 4:3, Pixel, NTSC, PAL, Stretch; Sega: Pixel,
-  Core, Stretch, 4:3, Square, 16:9)
+- **Aspect Ratio**: Stretch, Fit, Pixel Perfect (SNES: 4:3, Pixel, NTSC, PAL, Stretch; Sega and
+  NES: Pixel, 4:3, Core, Square, 16:9, Stretch). Since 1.2.0 the row goes on, for every system, to
+  4:3, 3:2, 16:9, 16:10, 5:4, 8:7, 10:9, 1:1 and **Custom**, the ratio of the **Custom Width** and
+  **Custom Height** rows (1 to 99 each)
+- **Integer Scale**: Off, On, Overscale (see [Scaling the picture](#scaling-the-picture))
+- **Filter Alignment**: Game Pixels, Screen Pixels (see [Scaling the picture](#scaling-the-picture))
+- **Big Core**, **Big Core Clock**: see [Big Core](#big-core)
 - **CPU Clock**: Automatic, or a fixed clock from 599 to 1999 MHz, for each system on its own
   (1399 MHz on a new card on the Konkr Pocket Advance, 1800 MHz on the Konkr Pocket Block)
 - **Run-Ahead**: Off, Balanced, Responsive, Max: runs frames ahead to hide the game's own input lag
@@ -61,6 +66,56 @@ The values:
 - **armGBA Core options**: BIOS (Nintendo's from the card, or armGBA's built-in), LCD Ghosting,
   Interlaced Rows, Audio Low-Pass Filter, Solar Sensor (for Boktai), Motion Controls and Rumble
   (both on, on a new card; see below)
+
+## Scaling the picture
+
+New in 1.2.0, for every system, each with its own settings:
+
+- **Aspect Ratio** has more ratios after each system's own, and **Custom**: set **Custom Width**
+  and **Custom Height** to the two numbers you want (21 and 9, 7 and 5...).
+- **Integer Scale**, **On**: the picture is kept at a whole multiple of the game's lines (2x, 3x...)
+  at the ratio you chose, so every line of the game is exactly as tall as the next. The picture
+  gets smaller where the screen is not a whole multiple of the game.
+- **Integer Scale**, **Overscale**: the next whole multiple up instead. The picture fills the
+  screen's height and the edges that no longer fit are cut, the same on both sides.
+- **Filter Alignment**: where the LCD Filter's lines go. **Game Pixels** draws them on the game's
+  pixels, which is exact at a whole scale and uneven at any other (some lines thicker than others).
+  **Screen Pixels** lays them on the screen's own pixels: evenly spaced at any size and ratio, the
+  picture under them scaled smoothly. It costs a few milliseconds a frame, and the console raises
+  the game's CPU clock for it the way it does for LCD1x and LCD3x (Automatic clock only).
+
+| Off | Integer Scale: On | Integer Scale: Overscale |
+|---|---|---|
+| ![Off](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/scale-off.png) | ![On](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/scale-integer.png) | ![Overscale](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/scale-overscale.png) |
+
+A NES game on the Konkr Pocket Advance: 2.67x, 2x, and 3x with 14 lines cut top and bottom.
+
+| Filter Alignment: Game Pixels | Filter Alignment: Screen Pixels |
+|---|---|
+| ![Game Pixels](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/filter-game-pixels.png) | ![Screen Pixels](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/filter-screen-pixels.png) |
+
+Scanlines at 2.67x, enlarged.
+
+![The Display page](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/igm-display-scale.png)
+
+## Big Core
+
+New in 1.2.0, and only for a console whose secure firmware has the optional multi-core patch
+(`tools/konkr/firmware` in the [source](https://github.com/TheGammaSqueeze/lk-mt6785), which has
+its own instructions; a mistake there needs SP Flash Tool to recover, so read them first). Without
+the patch both rows read "Not available" and the console works as it always did.
+
+- **Big Core** (off on a new card, kept per system): from the next game start, the game's
+  emulation runs on one of the console's big CPU cores, while the picture, the sound and the menus
+  stay where they were. The emulation itself takes a half to a third of the time, which leaves
+  room for run-ahead, fast forward and the heavier filters.
+- **Big Core Clock**: that core's clock, one of the console's own stock levels (up to 2050 MHz on
+  the Konkr Pocket Advance, 2000 MHz on the Konkr Pocket Block). One setting for all systems.
+
+A game that stalls on the big core is closed back to the menu. Netplay and link sessions run on
+the usual core.
+
+![Big Core](https://raw.githubusercontent.com/wiki/TheGammaSqueeze/GammaOSPico/images/igm-big-core.png)
 
 ## Every emulator's own options
 
